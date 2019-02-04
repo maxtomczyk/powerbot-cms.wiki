@@ -1,4 +1,3 @@
-# Installation
 To create project with Powerbot CMS use Powerbot CLI.
 
 1. Install Powerbot CLI
